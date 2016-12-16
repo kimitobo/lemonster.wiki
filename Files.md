@@ -1,1 +1,0 @@
-[Photos](https://github.com/kimitobo/lemonster/tree/master/Photos)
